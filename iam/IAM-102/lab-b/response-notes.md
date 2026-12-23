@@ -11,19 +11,18 @@ Tara, a loans officer at Prayan Bank Branch 9, reported a suspected phishing inc
 ### Step 1: Review the Phishing Incident Report
 I reviewed Tara's phishing incident report to understand the issue and identify the necessary security actions.
 
-![Replace this: what the screenshot shows](step-1.png)
-
+![Tara's phishing report](step-1.png)
 
 ### Step 2: Secure the Affected Account
 
 The next step is to secure Tara's account by resetting her password, revoking active sessions, and verifying MFA settings.
-![Replace this: what the screenshot shows](step-2.png)
+![Tara's account showing password expired and one-time password mode](step-2.png)
 
 ### Step 3: Verify Account Security
 
 The final step is to verify that Tara's account is secure, review authentication activity, and confirm that MFA protection is enabled.
 
-![Replace this: what the screenshot shows](step-3.png)
+[Okta System Log showing Tara's account activity](step-3.png)
 
 ## What to Tell Tara
 
