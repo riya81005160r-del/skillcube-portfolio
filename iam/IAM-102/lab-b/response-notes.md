@@ -1,35 +1,31 @@
 # Response Notes: Phished Staff Account
 
-Prayan Bank, phishing report from Tara, loans officer, Branch 9.
 
 <!-- Upload step-1.png, step-2.png and step-3.png to this folder, in the order you took the steps. Never include a password, even a temporary one. -->
 
 ## What Happened
 
-Replace this: what Tara reported, and when.
-
+Tara, a loans officer at Prayan Bank Branch 9, reported a suspected phishing incident involving her staff account. The incident required immediate investigation and appropriate security actions to protect her account.
 ## Steps I Took, in Order
 
-### Step 1: Replace this: name the step
-
-Replace this: what you did, and why it comes first.
+### Step 1: Review the Phishing Incident Report
+I reviewed Tara's phishing incident report to understand the issue and identify the necessary security actions.
 
 ![Replace this: what the screenshot shows](step-1.png)
 
-### Step 2: Replace this: name the step
 
-Replace this: what you did, and why it comes next.
+### Step 2: Secure the Affected Account
 
+The next step is to secure Tara's account by resetting her password, revoking active sessions, and verifying MFA settings.
 ![Replace this: what the screenshot shows](step-2.png)
 
-### Step 3: Replace this: name the step
+### Step 3: Verify Account Security
 
-Replace this: what you did, what you found, and why it comes last.
+The final step is to verify that Tara's account is secure, review authentication activity, and confirm that MFA protection is enabled.
 
 ![Replace this: what the screenshot shows](step-3.png)
 
 ## What to Tell Tara
 
-Replace this: one or two sentences on what she should do now.
-
+Tara, please reset your password immediately, enable MFA, and avoid clicking suspicious links or sharing your login credentials. Report any unusual account activity to the IT security team.
 Built during SkillCube IAM training. All data is fictional (Prayan Bank).
